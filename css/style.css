@@ -1,1 +1,44 @@
-/* Här skrivs all din CSS */
+:root {
+    --background: akfnhla; /*--var vid beteckning*/
+    --a-tag: black;
+} 
+
+main {
+    grid-template-areas: 
+    'nv-area'
+    'dc-area'
+    'hd-area'
+    'pr-area'
+    'if-area'
+    'ft-area';
+}
+
+#nv-area {
+    background-color: blue;
+    font-style: bold;
+}
+
+#dc-area {
+    background-color: red;
+}
+
+#hd-area {
+    background-color: green;
+    background-image: ;     /*rörande/stilla bild som matchar vintern*/
+}
+
+#pr-area {
+    background-color: blueviolet;
+}
+
+#if-area {
+    background-color: yellow;
+}
+
+#ft-area {
+    background-color: orange;
+}
+
+a {
+    color: black;
+}
