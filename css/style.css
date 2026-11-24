@@ -1,9 +1,10 @@
 :root {
     --background: akfnhla; /*--var vid beteckning*/
     --a-tag: black;
+    --background-btn: blueviolet;
 } 
 
-main {
+main_index {
     grid-template-areas: 
     'nv-area'
     'dc-area'
@@ -11,6 +12,18 @@ main {
     'pr-area'
     'if-area'
     'ft-area';
+}
+
+main_clothes {
+    grid-template-areas: 
+    'sc1 sc1 sc1 sc1'
+    'sc2 sc2 sc2 sc2'
+    'sc3 sc3 sc3 sc3'
+    'sc4 sc4 sc4 sc4';
+}
+
+main_varukorg {
+    grid-template-areas: ;
 }
 
 #nv-area {
@@ -40,5 +53,31 @@ main {
 }
 
 a {
-    color: black;
+    color: var(--a-tag);
+}
+
+.btn {
+    display: flex;
+    text-transform: uppercase;
+    background-color: var(--background-btn);
+    border: 2px solid var(--background-btn);
+    align-items: center;
+    padding: 1%;
+    text-decoration: none;
+}
+
+#sc1 {
+    background-color: blue;
+}
+
+#sc2 {
+    background-color: green;
+}
+
+#sc3 {
+    background-color: red;
+}
+
+#sc4 {
+    background-color: yellow;
 }
