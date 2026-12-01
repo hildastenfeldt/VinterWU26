@@ -1,83 +1,50 @@
 :root {
-    --background: akfnhla; /*--var vid beteckning*/
+    --main-color: rgba(32, 35, 42, 1);
+    --background: akfnhla;
     --a-tag: black;
+    --dc-area: #c92a2a;
+    --text-color: ;
     --background-btn: blueviolet;
 } 
 
-main_index {
-    grid-template-areas: 
-    'nv-area'
-    'dc-area'
-    'hd-area'
-    'pr-area'
-    'if-area'
-    'ft-area';
-}
-
-main_clothes {
-    grid-template-areas: 
-    'sc1 sc1 sc1 sc1'
-    'sc2 sc2 sc2 sc2'
-    'sc3 sc3 sc3 sc3'
-    'sc4 sc4 sc4 sc4';
-}
-
-main_varukorg {
-    grid-template-areas: ;
-}
-
-#nv-area {
-    background-color: blue;
-    font-style: bold;
-}
-
-#dc-area {
-    background-color: red;
-}
-
-#hd-area {
-    background-color: green;
-    background-image: ;     /*rörande/stilla bild som matchar vintern*/
-}
-
-#pr-area {
-    background-color: blueviolet;
-}
-
-#if-area {
-    background-color: yellow;
-}
-
-#ft-area {
-    background-color: orange;
-}
-
-a {
-    color: var(--a-tag);
-}
-
-.btn {
-    display: flex;
+* {
     text-transform: uppercase;
-    background-color: var(--background-btn);
-    border: 2px solid var(--background-btn);
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: ;
+    color: ;
+    font-family: ;
+}
+
+/* navigation */
+#nv-area {
+    background-color: ;
+    display: flex;
+    justify-content: center;
     align-items: center;
-    padding: 1%;
+    position: relative;
+}
+
+#nv-area a {
     text-decoration: none;
+    font-weight: bold;
 }
 
-#sc1 {
-    background-color: blue;
+#nv-area a:hover {
+    color: ;
 }
 
-#sc2 {
-    background-color: green;
+.varukorg-link {
+    padding: ;
+    border-radius: ;
 }
 
-#sc3 {
-    background-color: red;
-}
-
-#sc4 {
-    background-color: yellow;
+/* dopdown meny */  
+.dropdown {
+    position: relative;
+    display: inline-block;
 }
